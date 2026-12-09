@@ -1,97 +1,34 @@
-# Topic 6: Advanced Machine Learning
+# Week 6: Working with External Data & APIs
 
 ## 📚 Overview
 
-Explore cutting-edge machine learning techniques including ensemble methods, deep learning, and specialized algorithms for complex data types like images and text.
+Practical week focused on fetching and integrating external data via public APIs and remote datasets. Exercises emphasize safe requests, JSON normalization, caching, and merging API data with local files for analysis.
 
 ## 🎯 Learning Objectives
 
-By the end of this topic, you will be able to:
+By the end of this week you will be able to:
 
-- Implement advanced ensemble methods and model stacking
-- Build and train neural networks for various tasks
-- Apply deep learning to computer vision and NLP problems
-- Understand and implement attention mechanisms and transformers
-- Work with specialized algorithms for recommendation systems
-- Handle imbalanced datasets and class distribution issues
+- Explain REST API basics and common formats (JSON, CSV)
+- Implement safe API requests with retries and timeouts
+- Normalize nested JSON into pandas DataFrames
+- Cache and persist API responses during development
+- Merge external metadata with local datasets and document provenance
 
-## 📖 Topics Covered
+## 🎓 Session Resources
 
-### 1. Ensemble Methods
-- Bagging and boosting algorithms
-- Gradient boosting machines (XGBoost, LightGBM, CatBoost)
-- Model stacking and blending
-- Ensemble diversity and selection
+- Lecture: [Working with External Data & APIs](https://docs.google.com/presentation/d/1oeIQs-J0VXUy-q47VLeAYVMNk4Ae69iWFZPsh5oDBqQ/edit?slide=id.g230b312f0cd_0_28#slide=id.g230b312f0cd_0_28)
+- Tutorial: [Working with External Data & APIs](notebooks/tutorial_apis.ipynb)
 
-### 2. Deep Learning Fundamentals
-- Neural network architectures
-- Backpropagation and optimization
-- Convolutional Neural Networks (CNNs)
-- Recurrent Neural Networks (RNNs and LSTMs)
+## 🏁 Mini-Deliverable
 
-### 3. Computer Vision Applications
-- Image preprocessing and augmentation
-- Transfer learning with pre-trained models
-- Object detection and segmentation
-- Image classification projects
+Create a reproducible notebook that:
 
-### 4. Natural Language Processing
-- Text preprocessing and tokenization
-- Word embeddings and language models
-- Sentiment analysis and text classification
-- Transformer architectures and BERT
-
-### 5. Specialized Applications
-- Recommendation systems (collaborative and content-based)
-- Time series forecasting with deep learning
-- Generative models (GANs, VAEs)
-- Reinforcement learning basics
-
-## 🏗️ Project: Multi-Modal AI Application
-
-Develop an end-to-end application that combines computer vision and natural language processing to solve a real-world problem.
-
-### Project Options
-1. **Image captioning** system with attention mechanisms
-2. **Visual question answering** application
-3. **Content recommendation** system with multi-modal features
-4. **Sentiment analysis** of images and text
-
-## 📁 Files Structure
-
-```
-topic6/
-├── README.md
-├── notebooks/
-│   ├── 01_ensemble_methods.ipynb
-│   ├── 02_deep_learning_intro.ipynb
-│   ├── 03_computer_vision.ipynb
-│   ├── 04_nlp_applications.ipynb
-│   └── 05_multimodal_project.ipynb
-├── models/
-│   ├── ensemble/
-│   ├── deep_learning/
-│   └── pretrained/
-├── applications/
-│   ├── computer_vision/
-│   ├── nlp/
-│   └── multimodal/
-└── assignments/
-    ├── assignment_1.md
-    └── assignment_2.md
-```
-
-## 🔗 Key Libraries & Tools
-
-- **pytorch / tensorflow**: Deep learning frameworks
-- **transformers**: Pre-trained language models
-- **opencv**: Computer vision
-- **pillow**: Image processing
-- **nltk / spacy**: Natural language processing
-- **catboost / xgboost**: Advanced ensemble methods
+1. Implements a `safe_request` helper with retries and timeouts
+2. Fetches and caches API responses (or saves raw JSON locally)
+3. Normalizes JSON to a DataFrame and documents transformation steps
+4. Joins the API data with a local dataset in this repo and shows a short analysis
 
 ---
 
-**Next Topic**: [Topic 7: Model Deployment & MLOps](../topic7/README.md)
-
-**Previous Topic**: [Topic 5: Machine Learning Fundamentals](../topic5/README.md)
+**Previous Week**: [Week 5: Organizing Projects with GitHub + AI Helpers](../week5/README.md)
+**Next Week**: [Week 7: Inform I: Describing the Current State with Data](../week7/README.md)

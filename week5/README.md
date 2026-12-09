@@ -1,91 +1,44 @@
-# Topic 5: Machine Learning Fundamentals
+# Week 5: Organizing Projects with GitHub + AI Helpers
 
 ## 📚 Overview
 
-Dive into the core of machine learning with supervised and unsupervised algorithms. Learn to build, evaluate, and optimize models for various prediction and classification tasks.
+Learn professional coding practices by organizing your projects on GitHub and leveraging AI helpers like GitHub Copilot and ChatGPT to accelerate your development. This week focuses on version control, collaborative workflows, and using AI as a coding partner to improve productivity and code quality.
 
 ## 🎯 Learning Objectives
 
-By the end of this topic, you will be able to:
+By the end of this week, you will be able to:
 
-- Implement supervised learning algorithms (regression and classification)
-- Apply unsupervised learning techniques (clustering and dimensionality reduction)
-- Evaluate model performance using appropriate metrics
-- Handle overfitting and underfitting through proper validation
-- Optimize hyperparameters for better model performance
-- Compare and select appropriate algorithms for different problems
+- Understand Git and GitHub for version control and collaboration
+- Create, commit, and push code to GitHub repositories
+- Work with branches and pull requests
+- Use GitHub for team collaboration on data science projects
+- Leverage AI helpers (GitHub Copilot, ChatGPT) to write and debug code
+- Apply best practices for code organization and documentation
+- Use AI to accelerate code completion, testing, and documentation
 
-## 📖 Topics Covered
+## 🎓 Session Resources
 
-### 1. Supervised Learning - Regression
-- Linear and polynomial regression
-- Regularization techniques (Ridge, Lasso, Elastic Net)
-- Tree-based methods (Decision Trees, Random Forest)
-- Evaluation metrics (MSE, MAE, R²)
+- Lecture: [Organizing Projects with GitHub + AI Helpers](https://docs.google.com/presentation/d/17qr5r4V0jTdqEAMUix-iGxap5Bq_CKU6jnZ7Tg1pPyI/edit?slide=id.g3ca37c2d83d_0_8#slide=id.g3ca37c2d83d_0_8)
+- Tutorial: [GitHub Basics & AI-Assisted Coding](notebooks/tutorial_github_ai.ipynb)
 
-### 2. Supervised Learning - Classification
-- Logistic regression and SVM
-- Tree-based classifiers
-- Naive Bayes and k-NN
-- Evaluation metrics (Accuracy, Precision, Recall, F1, ROC-AUC)
+## 🏁 Mini-Deliverable
 
-### 3. Unsupervised Learning
-- Clustering algorithms (K-means, Hierarchical, DBSCAN)
-- Dimensionality reduction (PCA, t-SNE, UMAP)
-- Association rules and market basket analysis
-- Anomaly detection techniques
+Create a repository (or a local project folder) that includes:
 
-### 4. Model Evaluation & Validation
-- Cross-validation strategies
-- Bias-variance tradeoff
-- Learning curves and validation curves
-- Hyperparameter tuning with GridSearch and RandomSearch
+1. A clear `README.md` with project purpose and setup instructions
+2. A simple folder layout for code, notebooks, and data
+3. At least three meaningful commits with clear messages
+4. A short note describing how you used an AI helper (what it helped with and any edits you made)
 
-## 🏗️ Project: Multi-Model Comparison Framework
-
-Build a comprehensive framework for comparing multiple machine learning models on different datasets with automated evaluation and reporting.
-
-### Framework Features
-1. **Automated model training** pipeline
-2. **Cross-validation** with multiple strategies
-3. **Performance comparison** across algorithms
-4. **Automated reporting** with visualizations
-
-## 📁 Files Structure
+## 📁 Files (in this folder)
 
 ```
-topic5/
+week5/
 ├── README.md
-├── notebooks/
-│   ├── 01_linear_regression.ipynb
-│   ├── 02_classification_algorithms.ipynb
-│   ├── 03_unsupervised_learning.ipynb
-│   ├── 04_model_evaluation.ipynb
-│   └── 05_model_comparison_project.ipynb
-├── models/
-│   ├── regression/
-│   ├── classification/
-│   └── unsupervised/
-├── evaluation/
-│   ├── metrics.py
-│   ├── validation.py
-│   └── comparison.py
-└── assignments/
-    ├── assignment_1.md
-    └── assignment_2.md
+└── notebooks/
+	└── tutorial_github_ai.ipynb
 ```
-
-## 🔗 Key Libraries & Tools
-
-- **scikit-learn**: Core machine learning algorithms
-- **xgboost**: Gradient boosting
-- **lightgbm**: Efficient gradient boosting
-- **optuna**: Hyperparameter optimization
-- **mlxtend**: Extended ML utilities
-- **yellowbrick**: Visual analysis
 
 ---
 
-**Next Topic**: [Topic 6: Advanced Machine Learning](../topic6/README.md)
-
-**Previous Topic**: [Topic 4: Feature Engineering & Selection](../topic4/README.md)
+**Previous Week**: [Week 4: Data Visualization I: Telling Stories with Plotly](../week4/README.md)

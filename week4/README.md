@@ -1,90 +1,44 @@
-# Topic 4: Feature Engineering & Selection
+# Week 4: Data Visualization I – Telling Stories with Plotly
 
 ## 📚 Overview
 
-Transform raw data into meaningful features that improve model performance. Learn advanced techniques for creating, selecting, and optimizing features for machine learning applications.
+This week you'll learn how to visualize data and communicate insights using Plotly, a powerful Python library for interactive charts. You'll explore how to turn raw data into compelling visual stories that highlight trends, patterns, and relationships.
 
 ## 🎯 Learning Objectives
 
-By the end of this topic, you will be able to:
+By the end of this week, you will be able to:
 
-- Create meaningful features from raw data
-- Handle categorical and numerical variables effectively
-- Apply advanced feature engineering techniques
-- Select optimal feature sets for modeling
-- Work with time series and text data features
-- Implement automated feature engineering pipelines
+- Create basic and advanced plots with Plotly (scatter, bar, line, etc.)
+- Customize visualizations (colors, labels, legends, layouts)
+- Build interactive charts for data exploration
+- Use Plotly to tell a story with data
+- Apply visualization best practices for clarity and impact
 
-## 📖 Topics Covered
+## 🎓 Session Resources
 
-### 1. Feature Creation Techniques
-- Mathematical transformations and interactions
-- Polynomial and basis function features
-- Binning and discretization
-- Domain-specific feature engineering
+- Lecture: [Data Visualization I: Telling Stories with Plotly](https://docs.google.com/presentation/d/15ZDXg25nYkRzZROZodMW8JmPHcZ5Ce9XuOQuD1xYT74/edit?usp=sharing)
+- Tutorial: [Data Visualization I: Plotly Basics](notebooks/tutorial_plotly_basics.ipynb)
 
-### 2. Categorical Data Handling
-- One-hot encoding and target encoding
-- Feature hashing and embeddings
-- Handling high-cardinality categories
-- Ordinal encoding strategies
+## 🏗️ Mini-Deliverable
 
-### 3. Feature Selection Methods
-- Filter methods (correlation, mutual information)
-- Wrapper methods (forward/backward selection)
-- Embedded methods (regularization)
-- Feature importance analysis
+**Assignment:** Create your own analysis of the global temperature dataset using at least three different Plotly chart types. Your notebook should reveal patterns, trends, and insights about global temperatures over time.
 
-### 4. Specialized Feature Engineering
-- Time series features (lags, rolling windows)
-- Text features (TF-IDF, n-grams)
-- Image features (basic computer vision)
-- Graph and network features
+**Dataset:** Average Monthly Surface Temperature (`data/average-monthly-surface-temperature.csv`)
 
-## 🏗️ Project: Feature Engineering Competition Pipeline
+**Requirements:**
+1. **Explore the temperature dataset** - Load and examine the data
+2. **Create at least three different visualizations** using different chart types (bar, line, scatter, box plots, etc.)
+3. **Customize your charts** with meaningful titles, labels, colors, and legends
+4. **Add interactivity** - Use hover information, zooming, or filtering features
+5. **Interpret your findings** - Write markdown cells explaining what patterns you discovered and what they reveal
 
-Develop a comprehensive feature engineering pipeline optimized for machine learning competitions and real-world applications.
-
-### Pipeline Components
-1. **Automated feature generation** from multiple data types
-2. **Feature selection** algorithms with validation
-3. **Performance benchmarking** across different models
-4. **Scalable implementation** for large datasets
-
-## 📁 Files Structure
-
-```
-topic4/
-├── README.md
-├── notebooks/
-│   ├── 01_numerical_features.ipynb
-│   ├── 02_categorical_encoding.ipynb
-│   ├── 03_feature_selection.ipynb
-│   ├── 04_time_series_features.ipynb
-│   └── 05_competition_pipeline.ipynb
-├── feature_engineering/
-│   ├── transformers.py
-│   ├── selectors.py
-│   └── pipeline.py
-├── data/
-│   ├── competition_data/
-│   └── sample_datasets/
-└── assignments/
-    ├── assignment_1.md
-    └── assignment_2.md
-```
-
-## 🔗 Key Libraries & Tools
-
-- **scikit-learn**: Feature preprocessing and selection
-- **feature-engine**: Advanced feature engineering
-- **category_encoders**: Categorical encoding methods
-- **featuretools**: Automated feature engineering
-- **tsfresh**: Time series feature extraction
-- **pandas**: Data manipulation
+**Suggested Analyses:**
+- Compare average temperatures across different countries or regions
+- Track how temperatures have changed over specific time periods
+- Identify seasonal patterns in temperature data
+- Compare temperature ranges (min/max variations) across locations
+- Analyze temperature trends across decades
 
 ---
-
-**Next Topic**: [Topic 5: Machine Learning Fundamentals](../topic5/README.md)
-
-**Previous Topic**: [Topic 3: Exploratory Data Analysis & Visualization](../topic3/README.md)
+**Next Week**: [Week 5: Organizing Projects with GitHub + AI Helpers](../week5/README.md)
+**Previous Week**: [Week 3: Working with DataFrames II – Cleaning & Transforming Data](../week3/README.md)
